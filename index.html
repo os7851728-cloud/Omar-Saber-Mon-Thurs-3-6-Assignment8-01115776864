@@ -1,0 +1,549 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg bg-white d-flex justify-content-between ps-5 pe-5 pt-3 pb-3"
+    >
+      <div class="d-flex gap-3 text-nav">
+        <i class="text-white fa-solid fa-utensils"></i>
+        <div class="textnav">
+          <h4>What's For Dinner</h4>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="fs-5 text-secondary inav d-flex align-items-center gap-4">
+        <i class="fa-solid fa-bookmark"></i>
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <i class="fa-solid fa-gear"></i>
+        <img src="image/avatar-3.jpg" alt="avatar-3" />
+      </div>
+    </nav>
+    <div class="hero-sec m-auto w-70 bg-white rounded-4">
+      <div class="list d-flex gap-4">
+        <div class="hero-img position-relative" id="box">
+          <div class="bg-white pt-2 pb-2 ps-3 pe-0 w-30 rounded-4 ms-4 mt-3">
+            <i class="fa-solid fa-star text-warning"></i> 4.6 (421 reviews)
+          </div>
+          <div
+            class="d-flex justify-content-evenly ps-4 pe-4 pt-2 pb-3 gap-4 wcar bg-white rounded-4 z-3 m-auto position-absolute"
+          >
+            <div class="icoo1 text-center">
+              <i class="fa-solid fa-clock fs-4 text-warning m-2"></i>
+              <p class="m-0">Prep Time</p>
+              <h6 class="fw-bold m-0">15 min</h6>
+            </div>
+            <div class="icoo2 text-center">
+              <i class="fa-solid fa-fire-burner fs-4 text-warning m-2"></i>
+              <p class="m-0">Cook Time</p>
+              <h6 class="fw-bold m-0">20 min</h6>
+            </div>
+            <div class="icoo3 text-center">
+              <i class="fa-solid fa-users fs-4 text-warning m-2"></i>
+              <p class="m-0">Servings</p>
+              <h6 class="fw-bold m-0">4 people</h6>
+            </div>
+          </div>
+        </div>
+        <div class="text-lest w-60 p-4 mt-3 itex">
+          <span class="ps-2 pe-2 rounded-5 fw-bold text-success sp1" id="title"
+            >Easy</span
+          >
+          <span
+            class="ps-2 pe-2 rounded-5 fw-bold text-primary sp2"
+            id="category"
+            >Asian</span
+          >
+          <div class="d-flex justify-content-between">
+            <div>
+              <h2 class="fw-bold" id="type">Classic Beef Burger</h2>
+              <p class="fw-bold text-secondary" id="description">
+                Juicy homemade burger with all the fixings
+              </p>
+            </div>
+            <div class="ms-3">
+              <i
+                class="fa-solid fa-bookmark p-3 rounded-3 fs-5 text-center"
+              ></i>
+              <i
+                class="fa-solid fa-share-nodes p-3 rounded-3 fs-5 text-center"
+              ></i>
+            </div>
+          </div>
+          <ul class="gap-3 nav nav-tabs" id="myTab" role="tablist">
+            <li class="ms-4 mb-3 nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="home-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#home-tab-pane"
+                type="button"
+                role="tab"
+                aria-controls="home-tab-pane"
+                aria-selected="true"
+              >
+                <i class="bg-white w-auto me-2 fa-solid fa-list-check"></i
+                >Ingredients
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="profile-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#profile-tab-pane"
+                type="button"
+                role="tab"
+                aria-controls="profile-tab-pane"
+                aria-selected="false"
+              >
+                <i class="bg-white fa-solid fa-book-open w-auto me-2"></i
+                >Instructions
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="contact-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#contact-tab-pane"
+                type="button"
+                role="tab"
+                aria-controls="contact-tab-pane"
+                aria-selected="false"
+              >
+                <i class="bg-white w-auto me-2 fa-solid fa-chart-pie"></i
+                >Nutrition
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="meniu-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#meniu-tab-pane"
+                type="button"
+                role="tab"
+                aria-controls="meniu-tab-pane"
+                aria-selected="false"
+              >
+                <i class="w-auto me-2 fa-solid fa-lightbulb"></i> Chef's Tips
+              </button>
+            </li>
+          </ul>
+          <div class="tab-content border-bottom pb-4" id="myTabContent">
+            <div
+              class="tab-pane fade show active"
+              id="home-tab-pane"
+              role="tabpanel"
+              aria-labelledby="home-tab"
+              tabindex="0"
+            >
+              <div class="bgahmr rounded-4 mt-3 container py-4">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    1
+                  </div>
+                  <span class="fs-5 text-secondary" id="step1"
+                    >500g ground beef</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    2
+                  </div>
+                  <span class="fs-5 text-secondary" id="step2"
+                    >8 taco shells</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    3
+                  </div>
+                  <span class="fs-5 text-secondary" id="step3"
+                    >1 onion, diced</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    4
+                  </div>
+                  <span class="fs-5 text-secondary" id="step4"
+                    >2 tablespoons taco seasoning</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    5
+                  </div>
+                  <span class="fs-5 text-secondary" id="step5"
+                    >Shredded lettuce</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    6
+                  </div>
+                  <span class="fs-5 text-secondary" id="step6"
+                    >Diced tomatoes</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    7
+                  </div>
+                  <span class="fs-5 text-secondary" id="step7"
+                    >Shredded cheddar cheese</span
+                  >
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    8
+                  </div>
+                  <span class="fs-5 text-secondary" id="prep">Sour cream</span>
+                </div>
+
+                <div class="d-flex align-items-center">
+                  <div
+                    class="rounded-circle bgrning text-white fw-bold d-flex justify-content-center align-items-center me-3"
+                    style="width: 30px; height: 30px"
+                  >
+                    9
+                  </div>
+                  <span class="fs-5 text-secondary" id="cook">Salsa</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="profile-tab-pane"
+              role="tabpanel"
+              aria-labelledby="profile-tab"
+              tabindex="0"
+            >
+              <div class="container py-3">
+                <div class="d-flex align-items-start mb-5">
+                  <div
+                    class="rounded-4 bgrning text-white fw-bold d-flex justify-content-center align-items-center flex-shrink-0"
+                    style="width: 45px; height: 45px; font-size: 22px"
+                  >
+                    1
+                  </div>
+
+                  <p
+                    class="ms-4 mb-0 text-secondary"
+                    style="font-size: 18px; line-height: 1.7"
+                  >
+                    Heat a large skillet over medium-high heat. Cook ground beef
+                    until browned.
+                  </p>
+                </div>
+
+                <div class="d-flex align-items-start mb-5">
+                  <div
+                    class="rounded-4 bgrning text-white fw-bold d-flex justify-content-center align-items-center flex-shrink-0"
+                    style="width: 45px; height: 45px; font-size: 22px"
+                  >
+                    2
+                  </div>
+
+                  <p
+                    class="ms-4 mb-0 text-secondary"
+                    style="font-size: 18px; line-height: 1.7"
+                  >
+                    Add diced onion and cook until softened, about 5 minutes.
+                  </p>
+                </div>
+
+                <div class="d-flex align-items-start mb-5">
+                  <div
+                    class="rounded-4 bgrning text-white fw-bold d-flex justify-content-center align-items-center flex-shrink-0"
+                    style="width: 45px; height: 45px; font-size: 22px"
+                  >
+                    3
+                  </div>
+
+                  <p
+                    class="ms-4 mb-0 text-secondary"
+                    style="font-size: 18px; line-height: 1.7"
+                  >
+                    Stir in taco seasoning and 1/2 cup water. Simmer for 10
+                    minutes.
+                  </p>
+                </div>
+
+                <div class="d-flex align-items-start mb-5">
+                  <div
+                    class="rounded-4 bgrning text-white fw-bold d-flex justify-content-center align-items-center flex-shrink-0"
+                    style="width: 45px; height: 45px; font-size: 22px"
+                  >
+                    4
+                  </div>
+
+                  <p
+                    class="ms-4 mb-0 text-secondary"
+                    style="font-size: 18px; line-height: 1.7"
+                  >
+                    Warm taco shells according to package directions.
+                  </p>
+                </div>
+
+                <div class="d-flex align-items-start">
+                  <div
+                    class="rounded-4 bgrning text-white fw-bold d-flex justify-content-center align-items-center flex-shrink-0"
+                    style="width: 45px; height: 45px; font-size: 22px"
+                  >
+                    5
+                  </div>
+
+                  <p
+                    class="ms-4 mb-0 text-secondary"
+                    style="font-size: 18px; line-height: 1.7"
+                  >
+                    Fill each shell with seasoned beef.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="contact-tab-pane"
+              role="tabpanel"
+              aria-labelledby="contact-tab"
+              tabindex="0"
+            >
+              <div class="d-flex gap-3 justify-content-center">
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="fs-5 rounded-3 fa-solid fa-fire align-content-center"
+                    ></i>
+                    <span class="align-content-center">Calories</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">420 kcal</h4>
+                </div>
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="bger2 fs-5 rounded-3 fa-solid fa-dumbbell align-content-center text-primary"
+                    ></i>
+                    <span class="align-content-center">Protein</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">26g</h4>
+                </div>
+              </div>
+              <div class="d-flex gap-3 justify-content-center">
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="bger3 fs-5 rounded-3 fa-solid fa-wheat-awn align-content-center"
+                    ></i>
+                    <span class="align-content-center">Carbohydrates</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">22g</h4>
+                </div>
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="bger4 fs-5 rounded-3 fa-solid fa-droplet align-content-center"
+                    ></i>
+                    <span class="align-content-center">Fat</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">26g</h4>
+                </div>
+              </div>
+              <div class="d-flex gap-3 justify-content-center">
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="bger5 fs-5 rounded-3 fa-solid fa-seedling align-content-center"
+                    ></i>
+                    <span class="align-content-center">Fiber</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">5g</h4>
+                </div>
+                <div
+                  class="bger mt-3 rounded-2 p-3 d-flex w125 justify-content-between"
+                >
+                  <div class="mt-1 gap-2 d-flex">
+                    <i
+                      class="bger6 fs-5 rounded-3 fa-solid fa-cube align-content-center"
+                    ></i>
+                    <span class="align-content-center">Sodium</span>
+                  </div>
+                  <h4 class="fw-bold mt-2">890mg</h4>
+                </div>
+              </div>
+              <div>
+                <p class="text-white">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                  Aperiam blanditiis vel, earum soluta enim quidem quae maiores
+                  aspernatur illum facilis? Incidunt placeat architecto nesciunt
+                  blanditiis facilis est offic Lorem ipsum dolor sit amet
+                  consectetur adipisicing elit.lllllllllllll Iure nisi
+                  blanditiis quasi ratione rem, ipsa optio unde ut iste
+                  quibusdam saepe iusto praesentium culpa minima officia
+                  assumenda enim modi ab. Lorem ipsum dolor sit amet consectetur
+                  adipisicing elit. Ratione dolor soluta ab pariatur at
+                  voluptatum eius quaerat impedit unde placeat quidem magni
+                  quia, amet consequuntur quam dolores nihil. Temporibus,
+                  laboriosam.
+                </p>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="meniu-tab-pane"
+              role="tabpanel"
+              aria-labelledby="meniu-tab"
+              tabindex="0"
+            >
+              <div class="container py-3">
+                <div
+                  class="d-flex align-items-center mb-5 bdaer rounded-3 border-start border-4 border-warning rounded-start ps-4 me-4"
+                >
+                  <div class="">
+                    <div
+                      class="bgrning rounded-circle d-flex justify-content-center align-items-center text-white"
+                      style="width: 30px; height: 30px"
+                    >
+                      <i
+                        class="text-white bg-transparent fa-solid fa-check"
+                      ></i>
+                    </div>
+                  </div>
+
+                  <p
+                    class="fs-6 fw-bold ms-2 mb-0 text-secondary"
+                    style="font-size: 22px"
+                  >
+                    Drain excess fat from beef for healthier tacos
+                  </p>
+                </div>
+
+                <div
+                  class="d-flex align-items-center mb-5 bdaer rounded-3 border-start border-4 border-warning rounded-start ps-4 me-4"
+                >
+                  <div class="">
+                    <div
+                      class="bgrning rounded-circle d-flex justify-content-center align-items-center text-white"
+                      style="width: 30px; height: 30px"
+                    >
+                      <i
+                        class="text-white bg-transparent fa-solid fa-check"
+                      ></i>
+                    </div>
+                  </div>
+
+                  <p
+                    class="ms-2 fs-6 fw-bold mb-0 text-secondary"
+                    style="font-size: 22px"
+                  >
+                    Warm shells in oven for better texture
+                  </p>
+                </div>
+
+                <div
+                  class="bdaer rounded-3 d-flex align-items-center mb-5 border-start border-4 border-warning rounded-start ps-4 me-4"
+                >
+                  <div class="">
+                    <div
+                      class="bgrning rounded-circle d-flex justify-content-center align-items-center text-white"
+                      style="width: 30px; height: 30px"
+                    >
+                      <i
+                        class="text-white bg-transparent fa-solid fa-check"
+                      ></i>
+                    </div>
+                  </div>
+
+                  <p
+                    class="ms-2 fs-6 fw-bold mb-0 text-secondary"
+                    style="font-size: 22px"
+                  >
+                    Prepare all toppings before cooking beef
+                  </p>
+                </div>
+
+                <div
+                  class="bdaer rounded-3 d-flex align-items-center border-start border-4 border-warning rounded-start ps-4 me-4"
+                >
+                  <div class="">
+                    <div
+                      class="bgrning rounded-circle d-flex justify-content-center align-items-center text-white"
+                      style="width: 30px; height: 30px"
+                    >
+                      <i
+                        class="text-white bg-transparent fa-solid fa-check"
+                      ></i>
+                    </div>
+                  </div>
+
+                  <p
+                    class="ms-2 fs-6 fw-bold mb-0 text-secondary"
+                    style="font-size: 22px"
+                  >
+                    Use ground turkey for a lighter option
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            onclick="showRecipe()"
+            class="text-center mt-4 pt-3 pb-3 ps-3 pe-4 fw-bold bgdger text-white rounded-3"
+          >
+            <i class="bg-transparent text-white fa-solid fa-arrows-rotate"></i
+            >Try Another Recipe
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="css/bootstrap.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
